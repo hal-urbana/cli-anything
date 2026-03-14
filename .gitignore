@@ -19,6 +19,7 @@
 # Step 3: Allow cli-anything-plugin entirely
 !/cli-anything-plugin/
 !/codex-skill/
+!/cli-anything-mcp/
 
 # Step 4: Allow each software dir (top level only)
 !/gimp/
